@@ -1,0 +1,9 @@
+<h1 style="text-align: center;"> Cook To EAT </h1>
+<div class="main">
+  <div class="card" *ngFor="let res of recipe" >
+    <img src={{res.image}} alt={{res.name}}>
+    <h2> Item Name : {{res.name}} </h2>
+    <p> Ingredients : {{res.ingredients}} </p>
+  </div>
+</div>
+

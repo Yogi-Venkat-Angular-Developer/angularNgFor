@@ -1,0 +1,13 @@
+<div class="btns">
+  <h2> Projects </h2>
+  <button (click)="fun1()"> Products </button>
+  <button (click)="fun2()"> Recipes </button>
+</div>
+
+<div class="products" *ngIf="isProduct">
+<app-fetch-data></app-fetch-data>
+</div>
+
+<div class="recipes" *ngIf="isRecipes">
+   <app-recepies></app-recepies>
+</div>

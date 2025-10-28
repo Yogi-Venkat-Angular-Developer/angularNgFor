@@ -1,0 +1,17 @@
+<header>
+<h1> Angular </h1>
+<h2> Directives Ng For </h2>
+</header>
+
+
+<main>
+  <div class="card" *ngFor="let p of products">
+    <img src={{p.image}} alt="">
+    <div class="data" >
+      <h3>Product : {{p.title}}</h3>
+      <p>price : {{p.price}}</p>
+      <p *ngIf="isProduct">Descriotion : {{p.description}}</p>
+      <button (click)="fun1()">Description</button>
+    </div>
+  </div>
+</main>
